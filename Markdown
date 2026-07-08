@@ -1,0 +1,168 @@
+# Employee Attendance and Leave Management System
+
+## Description
+
+The Employee Attendance and Leave Management System is a Database Management System (DBMS) project developed to simplify the process of managing employee attendance and leave records. The system provides a centralized database where employee information, attendance details, and leave requests are stored securely. It minimizes manual record-keeping, improves data accuracy, and enables efficient retrieval of employee information through SQL queries.
+
+---
+
+## Objectives
+
+- Automate employee attendance management.
+- Maintain employee records in a centralized database.
+- Manage leave requests efficiently.
+- Reduce manual errors in attendance tracking.
+- Demonstrate the practical implementation of DBMS concepts.
+
+---
+
+## Technologies Used
+
+- MySQL
+- SQL
+- PHP
+- HTML
+- CSS
+- JavaScript
+- XAMPP Server
+
+---
+
+## Database Tables
+
+- Employee
+- Admin
+- Department
+- Attendance
+- Leave_Request
+
+---
+
+## Features
+
+- Employee Registration
+- Secure Login System
+- Employee Profile Management
+- Attendance Recording
+- Leave Application
+- Leave Approval and Rejection
+- Attendance History
+- Leave Status Tracking
+- Employee Search
+- Report Generation
+
+---
+
+## DBMS Concepts Used
+
+- Relational Database Design
+- Entity Relationship (ER) Diagram
+- Normalization (1NF, 2NF, 3NF)
+- Primary Key
+- Foreign Key
+- SQL Queries
+- CRUD Operations
+- Joins
+- Constraints
+- Aggregate Functions
+
+---
+
+## Project Structure
+
+```
+Employee-Attendance-and-Leave-Management-System/
+│
+├── README.md
+├── Source Code/
+│   ├── index.php
+│   ├── login.php
+│   ├── dashboard.php
+│   ├── attendance.php
+│   ├── leave_request.php
+│   ├── approve_leave.php
+│   ├── employee.php
+│   ├── admin.php
+│   ├── config.php
+│   └── logout.php
+│
+├── Database/
+│   └── employee_attendance.sql
+│
+├── Screenshots/
+│   ├── Login_Page.png
+│   ├── Dashboard.png
+│   ├── Attendance.png
+│   ├── Leave_Request.png
+│   └── Reports.png
+│
+└── Documentation/
+    └── Project_Report.pdf
+```
+
+---
+
+## How to Run
+
+1. Download or clone the project repository.
+2. Install XAMPP or WAMP Server.
+3. Start Apache and MySQL services.
+4. Open phpMyAdmin.
+5. Create a new database named **employee_attendance**.
+6. Import the **employee_attendance.sql** file.
+7. Copy the project folder into the **htdocs** directory.
+8. Open your browser and visit:
+
+```
+http://localhost/Employee-Attendance-and-Leave-Management-System/
+```
+
+9. Login using the available Admin or Employee credentials.
+
+---
+
+## Output
+
+The project successfully performs the following operations:
+
+- Employee Login
+- Admin Dashboard
+- Employee Dashboard
+- Attendance Management
+- Leave Request Management
+- Leave Approval System
+- Attendance Reports
+- Employee Record Management
+
+(Add screenshots inside the **Screenshots** folder.)
+
+---
+
+## Learning Outcomes
+
+- Designed a relational database using MySQL.
+- Implemented normalization techniques to reduce redundancy.
+- Applied SQL queries for data insertion, retrieval, updating, and deletion.
+- Established relationships using primary and foreign keys.
+- Developed a database-driven application for employee attendance and leave management.
+- Improved understanding of practical DBMS concepts and database design.
+
+---
+
+## Future Enhancements
+
+- Biometric Attendance Integration
+- QR Code Attendance
+- Payroll Management
+- Email Notifications
+- Mobile Application
+- Cloud Database Integration
+- Role-Based Access Control
+
+---
+
+## Author
+
+**Praganshree K**
+
+Bachelor of Technology (Artificial Intelligence and Data Science)
