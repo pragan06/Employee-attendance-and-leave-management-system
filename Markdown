@@ -4,7 +4,7 @@
 
 The Employee Attendance and Leave Management System is a Database Management System (DBMS) project developed to simplify the process of managing employee attendance and leave records. The system provides a centralized database where employee information, attendance details, and leave requests are stored securely. It minimizes manual record-keeping, improves data accuracy, and enables efficient retrieval of employee information through SQL queries.
 
----
+----
 
 ## Objectives
 
